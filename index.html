@@ -1163,6 +1163,7 @@ function renderBlocks(list){
   // opeenvolgende video's/bestanden samen in een raster (video's: 2 per rij)
   let out="",buf=[],vid=false;
   const flush=()=>{if(buf.length){out+=`<div class="grid${vid?" vids":""}">${buf.join("")}</div>`;buf=[];vid=false;}};
+  DOCOPEN = list.filter(b=>docInline(b)).length<=1; // meerdere documenten: dicht; enkel document: open
   for(const b of list){ if(["v","f","s"].includes(b[0]) && !docInline(b)){ buf.push(block(b)); if(b[0]==="v") vid=true; } else {flush(); out+=block(b);} }
   flush(); return out;
 }
