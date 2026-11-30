@@ -1119,7 +1119,7 @@ function docInline(b){
   const h = pg && pg.c.find(x=>x[0]==="html");
   if(h) return `<div class="docbody">${h[1]}</div>`;
   const pdf = bekijk && /\.pdf$/i.test(bekijk) ? bekijk : (drive && /\.pdf$/i.test(drive) ? drive : "");
-  if(pdf) return `<iframe class="pdfview" src="${esc(pdf)}#view=FitH" title="${esc(label)}" loading="lazy"></iframe><p class="pdfalt"><a href="${esc(pdf)}" target="_blank" rel="noopener">Pdf openen in een nieuw venster</a></p>`;
+  if(pdf) return `<iframe class="pdfview" src="${esc(pdf)}#view=FitH" title="${esc(label)}" loading="lazy"></iframe>`;
   return "";
 }
 function block(b){
@@ -1167,7 +1167,6 @@ function renderBlocks(list){
   // opeenvolgende video's/bestanden samen in een raster (video's: 2 per rij)
   let out="",buf=[],vid=false;
   const flush=()=>{if(buf.length){out+=`<div class="grid${vid?" vids":""}">${buf.join("")}</div>`;buf=[];vid=false;}};
-  DOCOPEN = list.filter(b=>docInline(b)).length<=1;
   for(const b of list){ if(["v","f","s"].includes(b[0]) && !docInline(b)){ buf.push(block(b)); if(b[0]==="v") vid=true; } else {flush(); out+=block(b);} }
   flush(); return out;
 }
