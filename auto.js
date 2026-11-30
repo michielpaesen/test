@@ -3,9 +3,6 @@ window.AUTO={
 "paginas": [],
 "docs": [
 {
-"id": "doc-zwem4-website-zwemmen",
-"p": "zwem4",
-"t": "Website zwemmen",
 "c": [
 [
 "f",
@@ -18,12 +15,12 @@ window.AUTO={
 "html",
 "<p>Verdere uitwerking website zwemmen<br />\n<br />\nTesten zwemmen<br />\n<br />\n<strong>3 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p>Test 100m borstcrawl zonder tuimelkeerpunt</p></li>\n<li><p>Test borstcrawl techniek</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>Test techniek tuimelkeerpunt</p></li>\n<li><p>Test 100m borstcrawl + tuimelkeerpunt</p></li>\n</ul>\n<p>3<sup>de</sup> trimester (les 19-27)</p>\n<ul>\n<li><p>Test techniek keerpunt schoolslag</p></li>\n<li><p>Test 200m schoolslag</p></li>\n</ul>\n<p><strong>4 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p>Test techniek tuimelkeerpunt in 100m borstcrawl</p></li>\n<li><p>Test 250m borstcrawl + tuimelkeerpunt</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>Test 500m borstcrawl + tuimelkeerpunt</p></li>\n<li><p>Test techniek keerpunt rugslag in 100m rugcrawl (kan misschien ook in 3<sup>de</sup> trimester vallen)</p></li>\n</ul>\n<p>3<sup>de</sup> trimester (les 19-27)</p>\n<ul>\n<li><p>Test 100m rugslag + tuimelkeerpunt</p></li>\n</ul>\n<p><strong>5 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p>100m rugcrawl + tuimelkeerpunt rug</p></li>\n<li><p>100m wisselslag (50m schoolslag / 50m crawl)</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>200m rugcrawl</p></li>\n</ul>\n<p>3<sup>de</sup> trimesters (les 19-27)</p>\n<ul>\n<li><p>150m wisselslag (50m rugcrawl – 50 schoolslag – 50m crawl)</p></li>\n<li><p>75m wisselslag</p></li>\n</ul>\n<p><strong>6 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p><mark>75m wisselslag (eventueel herhalen)</mark></p></li>\n<li><p>50m borstcrawl + Startduik blok (techniek)</p></li>\n<li><p>150m wisselslag (50m rugcrawl – 50 schoolslag – 50m crawl)</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>Ingangsproef hoger redder (reddend zwemmen)</p></li>\n</ul>\n<p>3<sup>de</sup> trimester (les 19-27)</p>\n<ul>\n<li><p>100m wisselslag (25m vlinder-25m rugcrawl – 25m schoolslag – 25m crawl)</p></li>\n<li><p>25m vlinder</p></li>\n<li><p>50m vlinder met zoomers (extra)</p></li>\n</ul>\n"
 ]
-]
+],
+"id": "doc-zwem4-website-zwemmen",
+"p": "zwem4",
+"t": "Website zwemmen"
 },
 {
-"id": "doc-zwem5-website-zwemmen",
-"p": "zwem5",
-"t": "Website zwemmen",
 "c": [
 [
 "f",
@@ -36,12 +33,12 @@ window.AUTO={
 "html",
 "<p>Verdere uitwerking website zwemmen<br />\n<br />\nTesten zwemmen<br />\n<br />\n<strong>3 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p>Test 100m borstcrawl zonder tuimelkeerpunt</p></li>\n<li><p>Test borstcrawl techniek</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>Test techniek tuimelkeerpunt</p></li>\n<li><p>Test 100m borstcrawl + tuimelkeerpunt</p></li>\n</ul>\n<p>3<sup>de</sup> trimester (les 19-27)</p>\n<ul>\n<li><p>Test techniek keerpunt schoolslag</p></li>\n<li><p>Test 200m schoolslag</p></li>\n</ul>\n<p><strong>4 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p>Test techniek tuimelkeerpunt in 100m borstcrawl</p></li>\n<li><p>Test 250m borstcrawl + tuimelkeerpunt</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>Test 500m borstcrawl + tuimelkeerpunt</p></li>\n<li><p>Test techniek keerpunt rugslag in 100m rugcrawl (kan misschien ook in 3<sup>de</sup> trimester vallen)</p></li>\n</ul>\n<p>3<sup>de</sup> trimester (les 19-27)</p>\n<ul>\n<li><p>Test 100m rugslag + tuimelkeerpunt</p></li>\n</ul>\n<p><strong>5 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p>100m rugcrawl + tuimelkeerpunt rug</p></li>\n<li><p>100m wisselslag (50m schoolslag / 50m crawl)</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>200m rugcrawl</p></li>\n</ul>\n<p>3<sup>de</sup> trimesters (les 19-27)</p>\n<ul>\n<li><p>150m wisselslag (50m rugcrawl – 50 schoolslag – 50m crawl)</p></li>\n<li><p>75m wisselslag</p></li>\n</ul>\n<p><strong>6 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p><mark>75m wisselslag (eventueel herhalen)</mark></p></li>\n<li><p>50m borstcrawl + Startduik blok (techniek)</p></li>\n<li><p>150m wisselslag (50m rugcrawl – 50 schoolslag – 50m crawl)</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>Ingangsproef hoger redder (reddend zwemmen)</p></li>\n</ul>\n<p>3<sup>de</sup> trimester (les 19-27)</p>\n<ul>\n<li><p>100m wisselslag (25m vlinder-25m rugcrawl – 25m schoolslag – 25m crawl)</p></li>\n<li><p>25m vlinder</p></li>\n<li><p>50m vlinder met zoomers (extra)</p></li>\n</ul>\n"
 ]
-]
+],
+"id": "doc-zwem5-website-zwemmen",
+"p": "zwem5",
+"t": "Website zwemmen"
 },
 {
-"id": "doc-zwem6-website-zwemmen",
-"p": "zwem6",
-"t": "Website zwemmen",
 "c": [
 [
 "f",
@@ -54,7 +51,10 @@ window.AUTO={
 "html",
 "<p>Verdere uitwerking website zwemmen<br />\n<br />\nTesten zwemmen<br />\n<br />\n<strong>3 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p>Test 100m borstcrawl zonder tuimelkeerpunt</p></li>\n<li><p>Test borstcrawl techniek</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>Test techniek tuimelkeerpunt</p></li>\n<li><p>Test 100m borstcrawl + tuimelkeerpunt</p></li>\n</ul>\n<p>3<sup>de</sup> trimester (les 19-27)</p>\n<ul>\n<li><p>Test techniek keerpunt schoolslag</p></li>\n<li><p>Test 200m schoolslag</p></li>\n</ul>\n<p><strong>4 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p>Test techniek tuimelkeerpunt in 100m borstcrawl</p></li>\n<li><p>Test 250m borstcrawl + tuimelkeerpunt</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>Test 500m borstcrawl + tuimelkeerpunt</p></li>\n<li><p>Test techniek keerpunt rugslag in 100m rugcrawl (kan misschien ook in 3<sup>de</sup> trimester vallen)</p></li>\n</ul>\n<p>3<sup>de</sup> trimester (les 19-27)</p>\n<ul>\n<li><p>Test 100m rugslag + tuimelkeerpunt</p></li>\n</ul>\n<p><strong>5 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p>100m rugcrawl + tuimelkeerpunt rug</p></li>\n<li><p>100m wisselslag (50m schoolslag / 50m crawl)</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>200m rugcrawl</p></li>\n</ul>\n<p>3<sup>de</sup> trimesters (les 19-27)</p>\n<ul>\n<li><p>150m wisselslag (50m rugcrawl – 50 schoolslag – 50m crawl)</p></li>\n<li><p>75m wisselslag</p></li>\n</ul>\n<p><strong>6 SPW</strong><br />\n1<sup>ste</sup> trimester (les 1-9)</p>\n<ul>\n<li><p><mark>75m wisselslag (eventueel herhalen)</mark></p></li>\n<li><p>50m borstcrawl + Startduik blok (techniek)</p></li>\n<li><p>150m wisselslag (50m rugcrawl – 50 schoolslag – 50m crawl)</p></li>\n</ul>\n<p>2<sup>de</sup> trimester (les 10-18)</p>\n<ul>\n<li><p>Ingangsproef hoger redder (reddend zwemmen)</p></li>\n</ul>\n<p>3<sup>de</sup> trimester (les 19-27)</p>\n<ul>\n<li><p>100m wisselslag (25m vlinder-25m rugcrawl – 25m schoolslag – 25m crawl)</p></li>\n<li><p>25m vlinder</p></li>\n<li><p>50m vlinder met zoomers (extra)</p></li>\n</ul>\n"
 ]
-]
+],
+"id": "doc-zwem6-website-zwemmen",
+"p": "zwem6",
+"t": "Website zwemmen"
 }
 ],
 "items": [
