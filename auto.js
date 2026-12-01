@@ -134,6 +134,17 @@ window.AUTO={
 "docs/zwem6/prestatietabel_75m_wisselslag_6de_jaar_spw.pdf",
 ""
 ]
+},
+{
+"pagina": "zr-reach",
+"sectie": "Documenten",
+"blok": [
+"f",
+"Reach",
+"3SPW - Zwemmen - Remediëring borstcrawl - Reach.docx",
+"docs/zr-reach/3spw_zwemmen_remediering_borstcrawl_reach.docx",
+"doc-zr-reach-3spw-zwemmen-remediering-borstcrawl-reach"
+]
 }
 ]
 };
