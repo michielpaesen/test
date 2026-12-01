@@ -156,6 +156,46 @@ window.AUTO={
 },
 {
 "pagina": "zr-reach",
+"sectie": null,
+"blok": [
+"html",
+"<div class=\"figure\"><img loading=\"lazy\" src=\"docs/zr-reach/3spw_zwemmen_remediering_borstcrawl_reach_oefening_1.png\" alt=\"Reach oefening 1\"></div>"
+]
+},
+{
+"pagina": "zr-reach",
+"sectie": null,
+"blok": [
+"html",
+"<div class=\"figure\"><img loading=\"lazy\" src=\"docs/zr-reach/3spw_zwemmen_remediering_borstcrawl_reach_oefening_2.png\" alt=\"Reach oefening 2\"></div>"
+]
+},
+{
+"pagina": "zr-reach",
+"sectie": null,
+"blok": [
+"html",
+"<div class=\"figure\"><img loading=\"lazy\" src=\"docs/zr-reach/3spw_zwemmen_remediering_borstcrawl_reach_oefening_3.png\" alt=\"Reach oefening 3\"></div>"
+]
+},
+{
+"pagina": "zr-reach",
+"sectie": null,
+"blok": [
+"html",
+"<div class=\"figure\"><img loading=\"lazy\" src=\"docs/zr-reach/3spw_zwemmen_remediering_borstcrawl_reach_oefening_4.png\" alt=\"Reach oefening 4\"></div>"
+]
+},
+{
+"pagina": "zr-reach",
+"sectie": null,
+"blok": [
+"html",
+"<div class=\"figure\"><img loading=\"lazy\" src=\"docs/zr-reach/3spw_zwemmen_remediering_borstcrawl_reach_oefening_5.png\" alt=\"Reach oefening 5\"></div>"
+]
+},
+{
+"pagina": "zr-reach",
 "sectie": "Documenten",
 "blok": [
 "f",
