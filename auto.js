@@ -4,17 +4,6 @@ window.AUTO={
 "docs": [],
 "items": [
 {
-"pagina": "z-prest",
-"sectie": "Documenten",
-"blok": [
-"f",
-"Prestatietabel_200m_schoolslag_3de-4de_SPW",
-"Prestatietabel_200m_schoolslag_3de-4de_SPW.pdf",
-"docs/z-prest/prestatietabel_200m_schoolslag_3de_4de_spw.pdf",
-""
-]
-},
-{
 "pagina": "zwem4",
 "sectie": "Documenten",
 "blok": [
