@@ -4,39 +4,6 @@ window.AUTO={
 "docs": [],
 "items": [
 {
-"pagina": "zwem4",
-"sectie": "Documenten",
-"blok": [
-"f",
-"Prestatietabel_100m_rugcrawl_3de-4de_SPW",
-"Prestatietabel_100m_rugcrawl_3de-4de_SPW.pdf",
-"docs/zwem4/prestatietabel_100m_rugcrawl_3de_4de_spw.pdf",
-""
-]
-},
-{
-"pagina": "zwem4",
-"sectie": "Documenten",
-"blok": [
-"f",
-"Prestatietabel_250m_borstcrawl_tkp_3de-4de_SPW",
-"Prestatietabel_250m_borstcrawl_tkp_3de-4de_SPW.pdf",
-"docs/zwem4/prestatietabel_250m_borstcrawl_tkp_3de_4de_spw.pdf",
-""
-]
-},
-{
-"pagina": "zwem4",
-"sectie": "Documenten",
-"blok": [
-"f",
-"Prestatietabel_500m_borstcrawl_tkp_3de-4de_SPW",
-"Prestatietabel_500m_borstcrawl_tkp_3de-4de_SPW.pdf",
-"docs/zwem4/prestatietabel_500m_borstcrawl_tkp_3de_4de_spw.pdf",
-""
-]
-},
-{
 "pagina": "zwem5",
 "sectie": "Documenten",
 "blok": [
