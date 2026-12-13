@@ -4,6 +4,16 @@ window.AUTO={
 "docs": [],
 "items": [
 {
+"pagina": "bb4-3x3",
+"sectie": null,
+"blok": [
+"v",
+"Spelregels 3x3",
+"4SPW - Basketbal - Spelregels 3x3 - Spelregels 3x3.mp4",
+"https://youtu.be/dTTqYLPtk_s"
+]
+},
+{
 "pagina": "zwem5",
 "sectie": "Documenten",
 "blok": [
